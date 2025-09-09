@@ -1,0 +1,173 @@
+body {
+    background-color: #f2a65a;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .card {
+    background-color: #fff;
+    border: 2px solid #00aaff;
+    display: flex;
+    padding: 30px;
+    border-radius: 10px;
+  }
+  
+  .left {
+    text-align: center;
+    padding-right: 30px;
+    border-right: 2px solid #eee;
+  }
+  
+  .profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #ccc; 
+    margin: 0 auto 20px;
+  }
+  
+  .name {
+    font-weight: bold;
+    color: #704214;
+  }
+  
+  .role {
+    color: #704214;
+    margin-bottom: 20px;
+  }
+  
+  .follow, .message {
+    padding: 10px 30px;
+    border: none;
+    border-radius: 25px;
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .follow {
+    background-color: #704214;
+    color: white;
+  }
+  
+  .message {
+    background-color: transparent;
+    color: #704214;
+    border: 3px solid #704214;
+  }
+  
+  .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-left: 30px;
+  }
+  
+  .info-box {
+    background-color: #ffe9cc;
+    padding: 20px 40px;
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  .info-box h3 {
+    font-size: 30px;
+    margin: 0;
+  }
+  
+  .info-box p {
+    margin: 5px 0 0;
+    font-size: 18px;
+  }
+  body {
+    background-color: #f2a65a;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .card {
+    background-color: #fff;
+    border: 2px solid #00aaff;
+    display: flex;
+    padding: 30px;
+    border-radius: 10px;
+  }
+  
+  .left {
+    text-align: center;
+    padding-right: 30px;
+    border-right: 2px solid #eee;
+  }
+  
+  .profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: #ccc;
+    margin: 0 auto 20px;
+  }
+  
+  .name {
+    font-weight: bold;
+    color: #704214;
+  }
+  
+  .role {
+    color: #704214;
+    margin-bottom: 20px;
+  }
+  
+  .follow, .message {
+    padding: 10px 30px;
+    border: none;
+    border-radius: 25px;
+    margin: 10px 0;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+  }
+  
+  .follow {
+    background-color: #704214;
+    color: white;
+  }
+  
+  .message {
+    background-color: transparent;
+    color: #704214;
+    border: 3px solid #704214;
+  }
+  
+  .right {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding-left: 30px;
+  }
+  
+  .info-box {
+    background-color: #ffe9cc;
+    padding: 20px 40px;
+    text-align: center;
+    margin-bottom: 10px;
+    border-radius: 5px;
+  }
+  
+  .info-box h3 {
+    font-size: 30px;
+    margin: 0;
+  }
+  
+  .info-box p {
+    margin: 5px 0 0;
+    font-size: 18px;
+  }
+    
